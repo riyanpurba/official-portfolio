@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Riyan Purba | Fullstack Web Developer untuk UMKM, Sekolah, dan Bisnis</title>
+    <title>Riyan Purba | Jasa Pembuatan Website & Web Developer</title>
     <meta name="description" content="Fullstack Web Developer yang membantu UMKM, sekolah, dan bisnis membuat website profesional: landing page, company profile, dan CMS custom." />
     <meta name="keywords" content="fullstack web developer, jasa pembuatan website, jasa landing page, jasa company profile, aplikasi web, React, Laravel, Riyan Purba" />
     <meta name="author" content="Riyan Purba" />
@@ -18,7 +18,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="preload" as="image" href="/hero.webp" type="image/webp" fetchpriority="high" />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Riyan Purba | Fullstack Web Developer" />
@@ -26,14 +26,14 @@
     <meta property="og:url" content="https://riyanpurba.vercel.app/" />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:site_name" content="Riyan Purba" />
-    <meta property="og:image" content="https://riyanpurba.vercel.app/rynprb.png" />
-    <meta property="og:image:width" content="640" />
-    <meta property="og:image:height" content="640" />
+    <meta property="og:image" content="https://riyanpurba.vercel.app/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Riyan Purba, Fullstack Web Developer" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Riyan Purba | Fullstack Web Developer" />
     <meta name="twitter:description" content="Landing page, company profile, dan aplikasi web untuk UMKM, sekolah, dan bisnis." />
-    <meta name="twitter:image" content="https://riyanpurba.vercel.app/rynprb.png" />
+    <meta name="twitter:image" content="https://riyanpurba.vercel.app/og.jpg" />
 
     <script type="application/ld+json">
       {
@@ -86,14 +86,20 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-09V67FP9VR"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-09V67FP9VR');
+      addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-09V67FP9VR';
+        document.head.appendChild(s);
+      });
     </script>
   </head>
   <body>
